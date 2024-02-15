@@ -19,12 +19,12 @@ The beginning of everything.
 TBD
 
 # Project Milestones
-* Part 1
+* Part 1 Deliverables
   - [team.txt](https://github.com/Team4GPA/SeQR/blob/main/doc/team.txt)
-* Part 2
+* Part 2 Deliverables
   - [Product Backlog - list of all user stories](https://github.com/Team4GPA/SeQR/wiki/Part-2:-Product-Backlog)
   - UI Mockups and Storyboard Sequences - diagram of app layout
-  - [SeQR Planning Board - track the progress of all user stories](https://github.com/orgs/Team4GPA/projects/1)
+  - [SeQR Planning Board - track the progress of all user stories, along with work distribution](https://github.com/orgs/Team4GPA/projects/1)
   - [CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app](https://github.com/Team4GPA/SeQR/wiki/Part-2:-CRC-Cards)
-* Part 3
-* Part 4
+* Part 3 Deliverables
+* Part 4 Deliverables
