@@ -24,6 +24,7 @@ TBD
 * Part 2
   - Product Backlog - list of all user stories
   - UI Mockups and Storyboard Sequences - diagram of app layout
+  - [SeQR Planning Board - track the progress of all user stories](https://github.com/orgs/Team4GPA/projects/1)
   - CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app
 * Part 3
 * Part 4
