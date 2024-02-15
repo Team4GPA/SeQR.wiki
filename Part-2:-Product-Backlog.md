@@ -22,5 +22,5 @@ Note this page is subjected to future changes (if possible)
 |[US 02.02.03](https://github.com/Team4GPA/SeQR/issues/28) |As an attendee, I want to update information such as name, homepage, and contact information on my profile.|Medium|12|
 |[US 02.03.01](https://github.com/Team4GPA/SeQR/issues/29) |As an attendee, I want to receive push notifications with important updates from the event organizers.|Medium|13|
 |[US 02.04.01](https://github.com/Team4GPA/SeQR/issues/30) |As an attendee, I want to view event details and announcements within the app.|Low|7|
-|US 02.05.01 |As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.|High|23|
-|US 02.06.01| As an attendee, I do not want to login to the app. No username, no password.|Medium|13|
+|[US 02.05.01](https://github.com/Team4GPA/SeQR/issues/31) |As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.|High|23|
+|[US 02.06.01](https://github.com/Team4GPA/SeQR/issues/32)| As an attendee, I do not want to login to the app. No username, no password.|Medium|13|
