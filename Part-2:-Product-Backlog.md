@@ -5,6 +5,8 @@ Note this page is subjected to future changes (if possible)
 
 [Progress on user stories (planning board)](https://github.com/orgs/Team4GPA/projects/1)
 
+[Click here if you want to see all of them under issues tab](https://github.com/Team4GPA/SeQR/issues)
+
 |User Story Code          | Description | Risk level|Story Points|
 |:-------------:         |-----------|:-----------:|:-----------:|
 |[US 01.01.01](https://github.com/Team4GPA/SeQR/issues/15)       |As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.|High|30|
