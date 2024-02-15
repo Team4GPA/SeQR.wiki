@@ -23,7 +23,7 @@ TBD
   - [team.txt](https://github.com/Team4GPA/SeQR/blob/main/doc/team.txt)
 * Part 2 Deliverables
   - [Product Backlog - list of all user stories](https://github.com/Team4GPA/SeQR/wiki/Part-2:-Product-Backlog)
-  - UI Mockups and Storyboard Sequences - diagram of app layout
+  - [UI Mockups and Storyboard Sequences - diagram of app layout](https://github.com/Team4GPA/SeQR/wiki/Part-2:-Storyboard)
   - [SeQR Planning Board - track the progress of all user stories, along with work distribution](https://github.com/orgs/Team4GPA/projects/1)
   - [CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app](https://github.com/Team4GPA/SeQR/wiki/Part-2:-CRC-Cards)
 * Part 3 Deliverables
