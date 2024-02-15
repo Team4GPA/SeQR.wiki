@@ -20,10 +20,10 @@ TBD
 
 # Project Milestones
 * Part 1
--[team.txt](https://github.com/Team4GPA/SeQR/blob/main/doc/team.txt)
+  -[team.txt](https://github.com/Team4GPA/SeQR/blob/main/doc/team.txt)
 * Part 2
-- Product Backlog - list of all user stories
-- UI Mockups and Storyboard Sequences - diagram of app layout
-- CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app
+  - Product Backlog - list of all user stories
+  - UI Mockups and Storyboard Sequences - diagram of app layout
+  - CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app
 * Part 3
 * Part 4
