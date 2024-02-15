@@ -1,4 +1,5 @@
 This page is about all the user stories in part 2 in ascending order. 
+
 Note this page is subjected to future changes (if possible)
 
 [Progress on user stories](https://github.com/orgs/Team4GPA/projects/1)
