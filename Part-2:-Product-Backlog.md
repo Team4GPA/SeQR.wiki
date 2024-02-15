@@ -13,14 +13,14 @@ Note this page is subjected to future changes (if possible)
 |[US 01.04.01](https://github.com/Team4GPA/SeQR/issues/19)        |As an organizer, I want to upload an event poster to provide visual information to attendees.|Medium|10|
 |[US 01.05.01](https://github.com/Team4GPA/SeQR/issues/20) |As an organizer, I want to track real-time attendance and receive alerts for important milestones.|Medium|15|
 |[US 01.06.01](https://github.com/Team4GPA/SeQR/issues/21) |As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code.|Medium|15|
-|US 01.07.01 |As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app.|High|25|
-|US 01.08.01 |As an organizer, I want to see on a map where users are checking in from.|High|25|
-|US 01.09.01 |As an organizer, I want to see how many times an attendee has checked into an event.|Low|10|
-|US 02.01.01| As an attendee, I want to quickly check into an event by scanning the provided QR code.|High|20|
-|US 02.02.01 |As an attendee, I want to upload a profile picture for a more personalized experience.|Medium|10|
-|US 02.02.02| As an attendee, I want to remove profile pictures if need be.|Low|8|
-|US 02.02.03 |As an attendee, I want to update information such as name, homepage, and contact information on my profile.|Medium|12|
-|US 02.03.01 |As an attendee, I want to receive push notifications with important updates from the event organizers.|Medium|13|
-|US 02.04.01 |As an attendee, I want to view event details and announcements within the app.|Low|7|
+|[US 01.07.01](https://github.com/Team4GPA/SeQR/issues/22) |As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app.|High|25|
+|[US 01.08.01](https://github.com/Team4GPA/SeQR/issues/23) |As an organizer, I want to see on a map where users are checking in from.|High|25|
+|[US 01.09.01](https://github.com/Team4GPA/SeQR/issues/24) |As an organizer, I want to see how many times an attendee has checked into an event.|Low|10|
+|[US 02.01.01](https://github.com/Team4GPA/SeQR/issues/25)| As an attendee, I want to quickly check into an event by scanning the provided QR code.|High|20|
+|[US 02.02.01](https://github.com/Team4GPA/SeQR/issues/26) |As an attendee, I want to upload a profile picture for a more personalized experience.|Medium|10|
+|[US 02.02.02](https://github.com/Team4GPA/SeQR/issues/27)| As an attendee, I want to remove profile pictures if need be.|Low|8|
+|[US 02.02.03](https://github.com/Team4GPA/SeQR/issues/28) |As an attendee, I want to update information such as name, homepage, and contact information on my profile.|Medium|12|
+|[US 02.03.01](https://github.com/Team4GPA/SeQR/issues/29) |As an attendee, I want to receive push notifications with important updates from the event organizers.|Medium|13|
+|[US 02.04.01](https://github.com/Team4GPA/SeQR/issues/30) |As an attendee, I want to view event details and announcements within the app.|Low|7|
 |US 02.05.01 |As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.|High|23|
 |US 02.06.01| As an attendee, I do not want to login to the app. No username, no password.|Medium|13|
