@@ -24,3 +24,10 @@ Note this page is subjected to future changes (if possible)
 |[US 02.04.01](https://github.com/Team4GPA/SeQR/issues/30) |As an attendee, I want to view event details and announcements within the app.|Low|7|
 |[US 02.05.01](https://github.com/Team4GPA/SeQR/issues/31) |As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.|High|23|
 |[US 02.06.01](https://github.com/Team4GPA/SeQR/issues/32)| As an attendee, I do not want to login to the app. No username, no password.|Medium|13|
+|[US 03.02.01](https://github.com/Team4GPA/SeQR/issues/33) |As a user, I want the option to enable or disable geolocation tracking for event verification.|High|25|
+|[US 04.01.01](https://github.com/Team4GPA/SeQR/issues/9)| As an administrator, I want to be able to remove events.|Low|5|
+|[US 04.02.01](https://github.com/Team4GPA/SeQR/issues/10) |As an administrator, I want to be able to remove profiles.|Low|4|
+|[US 04.03.01](https://github.com/Team4GPA/SeQR/issues/11)| As an administrator, I want to be able to remove images.|Low|5|
+|[US 04.04.01](https://github.com/Team4GPA/SeQR/issues/12) |As an administrator, I want to be able to browse events.|Medium|9|
+|[US 04.05.01](https://github.com/Team4GPA/SeQR/issues/13)|As an administrator, I want to be able to browse profiles.|Low|8|
+|[US 04.06.01](https://github.com/Team4GPA/SeQR/issues/14) |As an administrator, I want to be able to browse images.|Medium|10|
