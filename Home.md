@@ -2,6 +2,8 @@ Welcome to the SeQR wiki!
 
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
 
+The beginning of everything.
+
 # Members:
 | CCID          | Github username|
 |:------------- |:-------------- |
@@ -11,3 +13,17 @@ Welcome to the SeQR wiki!
 |nkanani        |NamraKanabi     |
 |rongjia2       |Xunzer          |
 |azwarich       |uabaz           |
+
+# Meetings:
+
+TBD
+
+# Project Milestones
+* Part 1
+[team.txt](https://github.com/Team4GPA/SeQR/blob/main/doc/team.txt)
+* Part 2
+Product Backlog - list of all user stories
+UI Mockups and Storyboard Sequences - diagram of app layout
+CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app
+* Part 3
+* Part 4
