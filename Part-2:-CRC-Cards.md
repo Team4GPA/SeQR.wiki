@@ -21,8 +21,8 @@
  | Scan QR code to check in | Event |  
  | Upload and remove Profile pictures | Profile | 
  | Generate profile picture from profile name | ProfilePicture | 
- | Update profile information |  | 
- | Receive and Display push notifications |  | 
+ | Update profile information | Annoucement | 
+ | Receive and Display push notifications | Notification | 
  | Get and display event details and announcements |   | 
  | Disable Geolocation Tracking |  | 
 
