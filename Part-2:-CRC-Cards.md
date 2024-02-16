@@ -1,5 +1,13 @@
 # CRC CARDS
 
+### Home Page
+ | Responsibilities | Collaborators |
+ | ---------------- | ------------- |
+ | Display the home page layout of the app| Event |  
+ | Link to the pages of creating, viewing and editing event| Profile | 
+ | Link to the profile page| Notification| 
+ | Link to the notification pop up |  | 
+
 ### Organizer
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
@@ -99,10 +107,27 @@
  | | Event Poster |
  | | Organizer |
 
+### Milestone
+ | Responsibilities | Collaborators |
+ | ---------------- | ------------- |
+ | Show the milestone| Organizer |  
+ | Can be sent to organizer as a Notification| Notification | 
+
+### Notification
+ | Responsibilities | Collaborators |
+ | ---------------- | ------------- |
+ | Can be created by the organizer| Organizer |  
+ | Can be sent to both attendee and organizer| Attendee | 
+ | Can involve milestone| Milestone| 
+ | Can involve annocement| Announcement | 
+ ||ReceiveNotification|
+
 ### ReceiveNotification
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
  | Receive a notification from FireBase Cloud Messaging and display it to attendees | Attendee |
+ ||Notification|
+ ||Organizer|
 
 ### CheckIn
  | Responsibilities | Collaborators |
