@@ -1,13 +1,5 @@
 # CRC CARDS
 
-### MainPageActivity
- | Responsibilities | Collaborators |
- | ---------------- | ------------- |
- | Display the home page layout of the app| Event |  
- | Link to the pages of creating, viewing and editing event| Profile | 
- | Link to the profile page| Notification| 
- | Link to the notification pop up |  | 
-
 ### Organizer
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
@@ -43,6 +35,16 @@
  | Get and display events to browse | Event |
  | Get and display profiles to browse | EventPoster |
  | Get and display images to browse | EventDB |
+
+### MainPageActivity
+ | Responsibilities | Collaborators |
+ | ---------------- | ------------- |
+ | Display the home page layout of the app| Event |  
+ | Link to the pages of creating, viewing and editing event| Profile | 
+ | Link to the profile page| Notification| 
+ | Link to the notification pop up | Organizer | 
+ || Attendee|
+ || Administrator|
 
 ### Profile
  | Responsibilities | Collaborators |
@@ -118,7 +120,7 @@
  | ---------------- | ------------- |
  | Can be created by the organizer| Organizer |  
  | Represent an annoucement| Notification | 
- | Can be sent to attendee as a Notification||
+ | Can be sent to attendee as a Notification|Attendee|
 
 ### Notification
  | Responsibilities | Collaborators |
