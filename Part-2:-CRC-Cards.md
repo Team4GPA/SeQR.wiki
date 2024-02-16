@@ -22,7 +22,7 @@
  | Scan QR code to check in | Event |  
  | Upload and remove Profile pictures | Profile | 
  | Generate profile picture from profile name | ProfilePicture | 
- | Update profile information | Annoucement | 
+ | Update profile information | announcement | 
  | Receive and Display push notifications | Notification | 
  | Get and display event details and announcements |   | 
  | Disable Geolocation Tracking |  | 
@@ -96,6 +96,8 @@
  | Update the values of an event in the Firebase Firestore database | Event | 
  | Read the values of an event in the Firebase Firestore database | | 
  | Delete an event in the Firebase Firestore database | | 
+ | Store announcement| |
+ | Store milestone| |
 
 ### QRCodeGenerator
  | Responsibilities | Collaborators |
@@ -121,7 +123,7 @@
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
  | Can be created by the organizer| Organizer |  
- | Represent an annoucement| Notification | 
+ | Represent an announcement| Notification | 
  | Can be sent to attendee as a Notification|Attendee|
 
 ### Notification
@@ -130,7 +132,7 @@
  | Can be created by the organizer| Organizer |  
  | Can be sent to both attendee and organizer| Attendee | 
  | Can involve milestone| Milestone| 
- | Can involve annocement| Announcement | 
+ | Can involve announcement| Announcement | 
  ||ReceiveNotification|
 
 ### ReceiveNotification
