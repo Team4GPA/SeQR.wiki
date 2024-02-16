@@ -1,5 +1,6 @@
 # CRC CARDS
 
+#### Main Classes
 ### Organizer
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
@@ -46,6 +47,7 @@
  || Attendee|
  || Administrator|
 
+#### App Functionality Classes
 ### Profile
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
