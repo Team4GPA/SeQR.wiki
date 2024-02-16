@@ -1,6 +1,6 @@
 Welcome to the SeQR wiki!
 
-[Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
+[Project Problem Description](https://github.com/Team4GPA/SeQR/blob/main/doc/problemDescription)
 
 The beginning of everything.
 
