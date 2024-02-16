@@ -7,6 +7,8 @@ Note this page is subjected to future changes (if possible)
 
 [Click here if you want to see all of them under issues tab](https://github.com/Team4GPA/SeQR/issues)
 
+[Milestones for halfway checkpoint](https://github.com/Team4GPA/SeQR/milestone/1)
+
 |User Story Code          | Description | Risk level|Story Points|
 |:-------------:         |-----------|:-----------:|:-----------:|
 |[US 01.01.01](https://github.com/Team4GPA/SeQR/issues/15)       |As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.|High|30|
