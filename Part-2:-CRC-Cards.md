@@ -1,6 +1,6 @@
 # CRC CARDS
 
-### Home Page
+### MainPageActivity
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
  | Display the home page layout of the app| Event |  
