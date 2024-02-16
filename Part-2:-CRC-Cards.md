@@ -113,6 +113,13 @@
  | Show the milestone| Organizer |  
  | Can be sent to organizer as a Notification| Notification | 
 
+### Announcement
+ | Responsibilities | Collaborators |
+ | ---------------- | ------------- |
+ | Can be created by the organizer| Organizer |  
+ | Represent an annoucement| Notification | 
+ | Can be sent to attendee as a Notification||
+
 ### Notification
  | Responsibilities | Collaborators |
  | ---------------- | ------------- |
