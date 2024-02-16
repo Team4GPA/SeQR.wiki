@@ -11,9 +11,9 @@
  | Generate and display alerts for attendance milestones | Event |
  | Share a QR code to other apps | EventPoster |
  | Generate unique QR code that links to event description and poster in app | CheckIn |
- | Display where users are checking in from | 
- | Track and display how many times an attendee has checked into an event | 
- | Disable Geolocation Tracking | 
+ | Display where users are checking in from |Notification|
+ | Track and display how many times an attendee has checked into an event | |
+ | Disable Geolocation Tracking | |
 
 ### Attendee
  | Responsibilities | Collaborators |
