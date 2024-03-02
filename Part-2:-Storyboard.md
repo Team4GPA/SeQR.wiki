@@ -3,11 +3,11 @@
 
 [Story Board Use Case Flows](https://docs.google.com/drawings/d/1TK08uftZYjelwquGmw9S39UHJsx8-yFdMaNV-B6TnBY/edit?usp=sharing)
 
-# Attendee
+## Attendee
 ![Story Board Description - Attendee](https://github.com/Team4GPA/SeQR/blob/main/storyboards/attendee.png)
-# Organizer
+## Organizer
 ![Story Board Description - Organizer](https://github.com/Team4GPA/SeQR/blob/main/storyboards/organizer.png)
-# Administrator
+## Administrator
 ![Story Board Description - Administrator](https://github.com/Team4GPA/SeQR/blob/main/storyboards/administrator.png)
 
 
