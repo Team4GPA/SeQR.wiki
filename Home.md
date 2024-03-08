@@ -16,7 +16,7 @@ The beginning of everything.
 
 # Meetings:
 
-TBD
+Check out the meeting records.
 
 # Project Milestones
 * Part 1 Deliverables
