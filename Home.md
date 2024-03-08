@@ -28,5 +28,5 @@ Check out the meeting records.
   - [CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app](https://github.com/Team4GPA/SeQR/wiki/Part-2:-CRC-Cards)
 * Part 3 Deliverables
   - [Javadoc](https://github.com/Team4GPA/SeQR/wiki/Part-3:-Javadoc)
-  - [UML Diagram) - analysis in CRC cards for our app](https://github.com/Team4GPA/SeQR/wiki/Part-3:-UML-Diagram)
+  - [UML Diagram](https://github.com/Team4GPA/SeQR/wiki/Part-3:-UML-Diagram)
 * Part 4 Deliverables
