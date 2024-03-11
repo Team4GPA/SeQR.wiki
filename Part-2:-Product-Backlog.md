@@ -1,5 +1,5 @@
 # Product Backlog
-This page is about all the user stories in part 2 in ascending order. 
+This page is about all the user stories in part 2 (3) in ascending order. 
 
 Note this page is subjected to future changes (if possible)
 
