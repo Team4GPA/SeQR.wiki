@@ -27,7 +27,7 @@ Check out the meeting records.
   - [SeQR Planning Board - track the progress of all user stories, along with work distribution](https://github.com/orgs/Team4GPA/projects/1)
   - [CRC Cards (Object-Oriented Analysis) - analysis in CRC cards for our app](https://github.com/Team4GPA/SeQR/wiki/Part-2:-CRC-Cards)
 * Part 3 Deliverables
-  - [Javadoc](https://htmlpreview.github.io/?https://github.com/Team4GPA/SeQR/blob/main/doc/javadoc/javadoctest/index.html)
+  - [Javadoc](https://htmlpreview.github.io/?https://github.com/Team4GPA/SeQR/blob/main/doc/JAVADOCS/index.html)
   - [UML Diagram](https://github.com/Team4GPA/SeQR/wiki/Part-3:-UML-Diagram-%5Bupdated-for-Part-4%5D)
 * Part 4 Deliverables
   - See the updates to previous deliverables and also our source code.
