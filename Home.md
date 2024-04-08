@@ -30,4 +30,4 @@ Check out the meeting records.
   - [Javadoc](https://htmlpreview.github.io/?https://github.com/Team4GPA/SeQR/blob/main/doc/javadoc/javadoctest/index.html)
   - [UML Diagram](https://github.com/Team4GPA/SeQR/wiki/Part-3:-UML-Diagram)
 * Part 4 Deliverables
-  - See the updates to previous deliverables.
+  - See the updates to previous deliverables and also our source code.
