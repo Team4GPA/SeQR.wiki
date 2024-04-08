@@ -3,6 +3,8 @@ This page is about all the user stories in part 2 (3) in ascending order.
 
 Note this page is subjected to future changes (if possible)
 
+All the user stories are done.
+
 [Progress on user stories (planning board)](https://github.com/orgs/Team4GPA/projects/1)
 
 [Click here if you want to see all of them under issues tab](https://github.com/Team4GPA/SeQR/issues)
